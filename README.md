@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0118-pascals-triangle) |
 | [0268-missing-number](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0268-missing-number) |
+| [1046-last-stone-weight](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1046-last-stone-weight) |
 ## Two Pointers
 |  |
 | ------- |
@@ -54,4 +55,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0234-palindrome-linked-list) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1046-last-stone-weight](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1046-last-stone-weight) |
 <!---LeetCode Topics End-->
