@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0118-pascals-triangle) |
 | [0268-missing-number](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0268-missing-number) |
 | [1046-last-stone-weight](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1046-last-stone-weight) |
+| [2104-sum-of-subarray-ranges](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2104-sum-of-subarray-ranges) |
 ## Two Pointers
 |  |
 | ------- |
@@ -57,8 +58,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0234-palindrome-linked-list) |
+| [2104-sum-of-subarray-ranges](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2104-sum-of-subarray-ranges) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [1046-last-stone-weight](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1046-last-stone-weight) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
