@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0021-merge-two-sorted-lists) |
 | [0086-partition-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0086-partition-list) |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0234-palindrome-linked-list) |
 ## Recursion
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0234-palindrome-linked-list) |
 | [2104-sum-of-subarray-ranges](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2104-sum-of-subarray-ranges) |
 ## Heap (Priority Queue)
@@ -105,4 +107,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0049-group-anagrams) |
+## Tree
+|  |
+| ------- |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0114-flatten-binary-tree-to-linked-list) |
+## Depth-First Search
+|  |
+| ------- |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0114-flatten-binary-tree-to-linked-list) |
+## Binary Tree
+|  |
+| ------- |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0114-flatten-binary-tree-to-linked-list) |
 <!---LeetCode Topics End-->
