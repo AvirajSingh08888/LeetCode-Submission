@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1046-last-stone-weight) |
 | [1094-car-pooling](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1094-car-pooling) |
+| [2100-find-good-days-to-rob-the-bank](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2104-sum-of-subarray-ranges](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2104-sum-of-subarray-ranges) |
 ## Two Pointers
 |  |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0005-longest-palindromic-substring) |
 | [0118-pascals-triangle](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0118-pascals-triangle) |
+| [2100-find-good-days-to-rob-the-bank](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2100-find-good-days-to-rob-the-bank) |
 ## Hash Table
 |  |
 | ------- |
@@ -96,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1094-car-pooling](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1094-car-pooling) |
+| [2100-find-good-days-to-rob-the-bank](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2100-find-good-days-to-rob-the-bank) |
 ## Divide and Conquer
 |  |
 | ------- |
