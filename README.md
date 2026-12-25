@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0005-longest-palindromic-substring) |
 | [0086-partition-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0088-merge-sorted-array) |
 | [0160-intersection-of-two-linked-lists](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0160-intersection-of-two-linked-lists) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0005-longest-palindromic-substring) |
 | [0118-pascals-triangle](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0118-pascals-triangle) |
 ## Hash Table
 |  |
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0005-longest-palindromic-substring) |
 | [0049-group-anagrams](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0049-group-anagrams) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 ## Tree
@@ -139,4 +142,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0994-rotting-oranges](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0994-rotting-oranges) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
