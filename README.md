@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0005-longest-palindromic-substring) |
 | [0062-unique-paths](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0062-unique-paths) |
+| [0070-climbing-stairs](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0118-pascals-triangle) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2100-find-good-days-to-rob-the-bank) |
 ## Hash Table
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0009-palindrome-number) |
 | [0062-unique-paths](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0062-unique-paths) |
+| [0070-climbing-stairs](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0268-missing-number) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1822-sign-of-the-product-of-an-array) |
 ## Binary Search
@@ -161,4 +163,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0062-unique-paths) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
