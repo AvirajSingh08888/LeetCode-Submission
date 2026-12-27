@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0005-longest-palindromic-substring) |
 | [0049-group-anagrams](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0049-group-anagrams) |
+| [0058-length-of-last-word](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0125-valid-palindrome) |
 | [0709-to-lower-case](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0709-to-lower-case) |
 | [1108-defanging-an-ip-address](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1108-defanging-an-ip-address) |
