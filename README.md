@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0118-pascals-triangle) |
+| [0136-single-number](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0136-single-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0268-missing-number) |
 | [0658-find-k-closest-elements](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0658-find-k-closest-elements) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0268-missing-number) |
 ## Linked List
 |  |
