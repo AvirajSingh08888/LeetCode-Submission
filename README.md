@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0657-robot-return-to-origin](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0657-robot-return-to-origin) |
 | [1094-car-pooling](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1094-car-pooling) |
 ## Prefix Sum
 |  |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0125-valid-palindrome) |
 | [0387-first-unique-character-in-a-string](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0387-first-unique-character-in-a-string) |
+| [0657-robot-return-to-origin](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0709-to-lower-case) |
 | [1108-defanging-an-ip-address](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1108-defanging-an-ip-address) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
