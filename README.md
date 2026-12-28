@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0086-partition-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0125-valid-palindrome) |
+| [0141-linked-list-cycle](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0234-palindrome-linked-list) |
 | [0295-find-median-from-data-stream](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0295-find-median-from-data-stream) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0049-group-anagrams) |
+| [0141-linked-list-cycle](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0160-intersection-of-two-linked-lists) |
 | [0268-missing-number](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0387-first-unique-character-in-a-string) |
@@ -89,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0023-merge-k-sorted-lists) |
 | [0086-partition-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0086-partition-list) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0141-linked-list-cycle](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0234-palindrome-linked-list) |
 ## Recursion
@@ -222,4 +225,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0295-find-median-from-data-stream) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
