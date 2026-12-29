@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0326-power-of-three) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1513-number-of-substrings-with-only-1s) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1822-sign-of-the-product-of-an-array) |
 ## Binary Search
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0387-first-unique-character-in-a-string) |
 | [0657-robot-return-to-origin](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0709-to-lower-case) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1108-defanging-an-ip-address](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1108-defanging-an-ip-address) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1513-number-of-substrings-with-only-1s) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
@@ -250,4 +252,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0128-longest-consecutive-sequence) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1071-greatest-common-divisor-of-strings) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1071-greatest-common-divisor-of-strings) |
 <!---LeetCode Topics End-->
