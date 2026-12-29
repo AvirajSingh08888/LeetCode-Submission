@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1822-sign-of-the-product-of-an-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2104-sum-of-subarray-ranges](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2104-sum-of-subarray-ranges) |
+| [2352-equal-row-and-column-pairs](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2352-equal-row-and-column-pairs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0160-intersection-of-two-linked-lists) |
 | [0268-missing-number](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0387-first-unique-character-in-a-string) |
+| [2352-equal-row-and-column-pairs](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2352-equal-row-and-column-pairs) |
 ## Math
 |  |
 | ------- |
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0682-baseball-game) |
 | [0946-validate-stack-sequences](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0946-validate-stack-sequences) |
 | [1094-car-pooling](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1094-car-pooling) |
+| [2352-equal-row-and-column-pairs](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2352-equal-row-and-column-pairs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -212,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0766-toeplitz-matrix](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0766-toeplitz-matrix) |
 | [0994-rotting-oranges](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0994-rotting-oranges) |
+| [2352-equal-row-and-column-pairs](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2352-equal-row-and-column-pairs) |
 ## Manacher
 |  |
 | ------- |
