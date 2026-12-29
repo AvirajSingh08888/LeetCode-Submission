@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0118-pascals-triangle) |
+| [0128-longest-consecutive-sequence](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0136-single-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0268-missing-number) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0160-intersection-of-two-linked-lists) |
 | [0268-missing-number](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0268-missing-number) |
@@ -244,4 +246,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0230-kth-smallest-element-in-a-bst) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
