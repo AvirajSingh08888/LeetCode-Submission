@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0031-next-permutation](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0031-next-permutation) |
 | [0049-group-anagrams](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0049-group-anagrams) |
+| [0078-subsets](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0118-pascals-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0128-longest-consecutive-sequence) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0268-missing-number) |
@@ -263,4 +265,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1071-greatest-common-divisor-of-strings) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
