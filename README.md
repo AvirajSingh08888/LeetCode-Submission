@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1822-sign-of-the-product-of-an-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2104-sum-of-subarray-ranges](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2104-sum-of-subarray-ranges) |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2352-equal-row-and-column-pairs](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2352-equal-row-and-column-pairs) |
 ## Two Pointers
 |  |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1071-greatest-common-divisor-of-strings](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1513-number-of-substrings-with-only-1s) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1822-sign-of-the-product-of-an-array) |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2125-number-of-laser-beams-in-a-bank) |
 ## Binary Search
 |  |
 | ------- |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1108-defanging-an-ip-address](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1108-defanging-an-ip-address) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1513-number-of-substrings-with-only-1s) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2125-number-of-laser-beams-in-a-bank) |
 ## Tree
 |  |
 | ------- |
@@ -215,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0766-toeplitz-matrix](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0766-toeplitz-matrix) |
 | [0994-rotting-oranges](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0994-rotting-oranges) |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2352-equal-row-and-column-pairs](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2352-equal-row-and-column-pairs) |
 ## Manacher
 |  |
