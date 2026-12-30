@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0234-palindrome-linked-list) |
 | [0295-find-median-from-data-stream](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0295-find-median-from-data-stream) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0148-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0268-missing-number) |
 | [0295-find-median-from-data-stream](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0295-find-median-from-data-stream) |
@@ -125,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0086-partition-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0086-partition-list) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0141-linked-list-cycle](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0234-palindrome-linked-list) |
 ## Recursion
@@ -175,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0148-sort-list) |
 | [0191-number-of-1-bits](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0215-kth-largest-element-in-an-array) |
 ## Quickselect
@@ -270,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0148-sort-list) |
 ## Tournament Sort
 |  |
 | ------- |
