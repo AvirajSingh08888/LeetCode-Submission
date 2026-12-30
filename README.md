@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2100-find-good-days-to-rob-the-bank](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2104-sum-of-subarray-ranges](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2104-sum-of-subarray-ranges) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2125-number-of-laser-beams-in-a-bank) |
+| [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2352-equal-row-and-column-pairs](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2352-equal-row-and-column-pairs) |
 | [2679-sum-in-a-matrix](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2679-sum-in-a-matrix) |
 ## Two Pointers
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0658-find-k-closest-elements) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [1094-car-pooling](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1094-car-pooling) |
+| [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2679-sum-in-a-matrix](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2679-sum-in-a-matrix) |
 ## Dynamic Programming
 |  |
@@ -216,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 ## Bracket Sequences
 |  |
 | ------- |
