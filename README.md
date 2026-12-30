@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1046-last-stone-weight) |
 | [1094-car-pooling](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1094-car-pooling) |
+| [1395-count-number-of-teams](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1395-count-number-of-teams) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2100-find-good-days-to-rob-the-bank) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0118-pascals-triangle) |
 | [0120-triangle](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0120-triangle) |
+| [1395-count-number-of-teams](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1395-count-number-of-teams) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2100-find-good-days-to-rob-the-bank) |
 ## Hash Table
 |  |
@@ -311,4 +313,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0075-sort-colors) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [1395-count-number-of-teams](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1395-count-number-of-teams) |
+## Segment Tree
+|  |
+| ------- |
+| [1395-count-number-of-teams](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1395-count-number-of-teams) |
 <!---LeetCode Topics End-->
