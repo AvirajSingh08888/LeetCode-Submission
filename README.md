@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2104-sum-of-subarray-ranges](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2104-sum-of-subarray-ranges) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2352-equal-row-and-column-pairs](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2352-equal-row-and-column-pairs) |
+| [2679-sum-in-a-matrix](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2679-sum-in-a-matrix) |
 ## Two Pointers
 |  |
 | ------- |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0658-find-k-closest-elements) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [1094-car-pooling](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1094-car-pooling) |
+| [2679-sum-in-a-matrix](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2679-sum-in-a-matrix) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0658-find-k-closest-elements) |
 | [1046-last-stone-weight](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1046-last-stone-weight) |
 | [1094-car-pooling](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1094-car-pooling) |
+| [2679-sum-in-a-matrix](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2679-sum-in-a-matrix) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -153,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0946-validate-stack-sequences](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0946-validate-stack-sequences) |
 | [1094-car-pooling](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1094-car-pooling) |
 | [2352-equal-row-and-column-pairs](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2352-equal-row-and-column-pairs) |
+| [2679-sum-in-a-matrix](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2679-sum-in-a-matrix) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -228,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0994-rotting-oranges) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2352-equal-row-and-column-pairs](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2352-equal-row-and-column-pairs) |
+| [2679-sum-in-a-matrix](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2679-sum-in-a-matrix) |
 ## Manacher
 |  |
 | ------- |
