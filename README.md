@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0031-next-permutation](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0031-next-permutation) |
 | [0049-group-anagrams](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0049-group-anagrams) |
+| [0074-search-a-2d-matrix](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0088-merge-sorted-array) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0074-search-a-2d-matrix) |
 | [0268-missing-number](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0268-missing-number) |
 | [0633-sum-of-square-numbers](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0633-sum-of-square-numbers) |
 | [0658-find-k-closest-elements](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0658-find-k-closest-elements) |
@@ -221,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0074-search-a-2d-matrix) |
 | [0766-toeplitz-matrix](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0766-toeplitz-matrix) |
 | [0994-rotting-oranges](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0994-rotting-oranges) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2125-number-of-laser-beams-in-a-bank) |
