@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1046-last-stone-weight) |
 | [1094-car-pooling](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1094-car-pooling) |
+| [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2104-sum-of-subarray-ranges](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2104-sum-of-subarray-ranges) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0658-find-k-closest-elements) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [1094-car-pooling](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1094-car-pooling) |
+| [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [1657-determine-if-two-strings-are-close](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1657-determine-if-two-strings-are-close) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [2679-sum-in-a-matrix](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2679-sum-in-a-matrix) |
@@ -220,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 ## Bracket Sequences
