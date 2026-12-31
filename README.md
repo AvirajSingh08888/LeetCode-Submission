@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1094-car-pooling](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1094-car-pooling) |
 | [1395-count-number-of-teams](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1395-count-number-of-teams) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
+| [1817-finding-the-users-active-minutes](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1817-finding-the-users-active-minutes) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2104-sum-of-subarray-ranges](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2104-sum-of-subarray-ranges) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0387-first-unique-character-in-a-string) |
 | [0767-reorganize-string](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0767-reorganize-string) |
 | [1657-determine-if-two-strings-are-close](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1657-determine-if-two-strings-are-close) |
+| [1817-finding-the-users-active-minutes](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1817-finding-the-users-active-minutes) |
 | [2352-equal-row-and-column-pairs](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2352-equal-row-and-column-pairs) |
 ## Math
 |  |
