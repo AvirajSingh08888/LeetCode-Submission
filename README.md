@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0031-next-permutation](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0031-next-permutation) |
 | [0049-group-anagrams](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0049-group-anagrams) |
+| [0063-unique-paths-ii](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0078-subsets) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0005-longest-palindromic-substring) |
 | [0062-unique-paths](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0118-pascals-triangle) |
 | [0120-triangle](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0120-triangle) |
@@ -245,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0074-search-a-2d-matrix) |
 | [0766-toeplitz-matrix](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0766-toeplitz-matrix) |
 | [0994-rotting-oranges](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0994-rotting-oranges) |
