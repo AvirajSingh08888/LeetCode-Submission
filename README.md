@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0295-find-median-from-data-stream](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0295-find-median-from-data-stream) |
 | [0658-find-k-closest-elements](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0658-find-k-closest-elements) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0719-find-k-th-smallest-pair-distance) |
+| [0767-reorganize-string](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0767-reorganize-string) |
 | [1094-car-pooling](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1094-car-pooling) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [1657-determine-if-two-strings-are-close](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1657-determine-if-two-strings-are-close) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0160-intersection-of-two-linked-lists) |
 | [0268-missing-number](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0387-first-unique-character-in-a-string) |
+| [0767-reorganize-string](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0767-reorganize-string) |
 | [1657-determine-if-two-strings-are-close](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1657-determine-if-two-strings-are-close) |
 | [2352-equal-row-and-column-pairs](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2352-equal-row-and-column-pairs) |
 ## Math
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0215-kth-largest-element-in-an-array) |
 | [0295-find-median-from-data-stream](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0295-find-median-from-data-stream) |
 | [0658-find-k-closest-elements](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0658-find-k-closest-elements) |
+| [0767-reorganize-string](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0767-reorganize-string) |
 | [1046-last-stone-weight](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1046-last-stone-weight) |
 | [1094-car-pooling](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1094-car-pooling) |
 | [2679-sum-in-a-matrix](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2679-sum-in-a-matrix) |
@@ -206,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0387-first-unique-character-in-a-string) |
 | [0657-robot-return-to-origin](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0709-to-lower-case) |
+| [0767-reorganize-string](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0767-reorganize-string) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1108-defanging-an-ip-address](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1108-defanging-an-ip-address) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1513-number-of-substrings-with-only-1s) |
@@ -233,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0767-reorganize-string](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0767-reorganize-string) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
@@ -274,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0387-first-unique-character-in-a-string) |
+| [0767-reorganize-string](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0767-reorganize-string) |
 | [1657-determine-if-two-strings-are-close](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1657-determine-if-two-strings-are-close) |
 ## Merge Sort
 |  |
