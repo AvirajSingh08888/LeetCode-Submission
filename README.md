@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0283-move-zeroes) |
 | [0658-find-k-closest-elements](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0658-find-k-closest-elements) |
 | [0682-baseball-game](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0682-baseball-game) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0719-find-k-th-smallest-pair-distance) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0234-palindrome-linked-list) |
+| [0283-move-zeroes](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0295-find-median-from-data-stream) |
 | [0633-sum-of-square-numbers](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0633-sum-of-square-numbers) |
 | [0658-find-k-closest-elements](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0658-find-k-closest-elements) |
