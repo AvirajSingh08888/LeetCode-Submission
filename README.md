@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0633-sum-of-square-numbers](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0633-sum-of-square-numbers) |
 | [0658-find-k-closest-elements](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0658-find-k-closest-elements) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0719-find-k-th-smallest-pair-distance) |
+| [1163-last-substring-in-lexicographical-order](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1163-last-substring-in-lexicographical-order) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 ## Sorting
 |  |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0767-reorganize-string) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1108-defanging-an-ip-address](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1108-defanging-an-ip-address) |
+| [1163-last-substring-in-lexicographical-order](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1163-last-substring-in-lexicographical-order) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1513-number-of-substrings-with-only-1s) |
 | [1657-determine-if-two-strings-are-close](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1657-determine-if-two-strings-are-close) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
@@ -347,4 +349,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1395-count-number-of-teams](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1395-count-number-of-teams) |
+## Lyndon Factorization
+|  |
+| ------- |
+| [1163-last-substring-in-lexicographical-order](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/1163-last-substring-in-lexicographical-order) |
 <!---LeetCode Topics End-->
