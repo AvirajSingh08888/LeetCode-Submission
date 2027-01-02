@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0031-next-permutation) |
+| [0035-search-insert-position](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0063-unique-paths-ii) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0268-missing-number](https://github.com/AvirajSingh08888/LeetCode-Submission/tree/master/0268-missing-number) |
